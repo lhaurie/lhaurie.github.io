@@ -164,7 +164,7 @@
 </details>
 
 <details class="chapter">
-  <summary class="chapter-title">Classical mechanics </summary>
+<summary class="chapter-title">Classical mechanics </summary>
   <div class="chapter-content">
   <ul>
 
@@ -174,9 +174,8 @@
       </a>
 
       <p>
-        A foundational chapter introducing classical mechanics of point-like objects from a modern perspective: 
-        frames are built using differential geometry, dynamics is formulated as a flow on state space, 
-        and conservation laws emerge from symmetry principles.
+        Classical mechanics of point-like objects from a modern perspective: frames from differential geometry,
+        dynamics as a flow on state space, and conservation laws emerging from symmetries.
       </p>
 
       <ul class="subtopics">
@@ -185,23 +184,19 @@
           <span class="phenomenon"> Frames and geometric structure of space </span>
           <span class="dates">(Newton → modern maths)</span>:
           <span class="details">
-            Motion requires a precise mathematical structure: space is modeled as a manifold, 
-            with tangent spaces encoding velocities. A frame corresponds to choosing a basis 
-            of these tangent spaces at each point, together with time and an origin. 
-            Coordinate systems induce (holonomic) frames, while inertial frames are those 
-            where free motion is uniform and rectilinear.
+            Space is a manifold whose tangent spaces encode velocities. A frame is a choice of basis
+            of these tangent spaces, together with time and an origin. Coordinate systems induce
+            holonomic frames; inertial frames are those where free motion is uniform and rectilinear.
           </span>
         </li>
 
         <li>
-          <span class="phenomenon"> Newton’s laws, momentum and work-energy </span>
+          <span class="phenomenon"> Newton's laws, momentum and work-energy </span>
           <span class="dates">(17th–18th century)</span>:
           <span class="details">
-            Newton’s laws define dynamics through the evolution of momentum, 
-            while the concept of work links forces to energy variations. 
-            Kinetic energy naturally emerges from the work-energy theorem, 
-            clarifying the distinction between instantaneous forces, accumulated work, 
-            and state functions such as energy.
+            Newton's laws govern the evolution of momentum, while work links forces to energy changes.
+            Kinetic energy emerges from the work-energy theorem, separating instantaneous forces,
+            path-dependent work and state functions.
           </span>
         </li>
 
@@ -209,10 +204,8 @@
           <span class="phenomenon"> State space and dynamical systems </span>
           <span class="dates">(modern formulation)</span>:
           <span class="details">
-            A mechanical system is described by its state (position and velocity), 
-            evolving as a trajectory in state space. Newton’s equations define a vector field 
-            whose integral curves are physical motions. Observables are functions on this space, 
-            and conservation corresponds to invariance along these trajectories.
+            A state is a position and a velocity. Newton's equations define a vector field on state space
+            whose integral curves are the motions, and observables are functions on this space.
           </span>
         </li>
 
@@ -220,10 +213,8 @@
           <span class="phenomenon"> Meaning of conservation laws </span>
           <span class="dates">(Euler → Noether)</span>:
           <span class="details">
-            A quantity is conserved if it remains constant along all solutions of the equations of motion. 
-            Momentum, energy, and angular momentum are not always conserved: their conservation depends 
-            on specific physical conditions. This formalism clarifies the difference between state functions 
-            (observables) and path-dependent quantities like work.
+            A quantity is conserved if it is constant along all solutions of the equations of motion.
+            This separates observables (state functions) from path-dependent quantities like work.
           </span>
         </li>
 
@@ -231,9 +222,8 @@
           <span class="phenomenon"> Momentum conservation and translation symmetry </span>
           <span class="dates">(Newtonian mechanics)</span>:
           <span class="details">
-            Momentum is conserved when the net external force vanishes. 
-            Physically, this reflects invariance under spatial translations: 
-            the laws of physics are identical everywhere, leading to conservation of momentum.
+            Momentum is conserved when the net external force vanishes, reflecting invariance
+            under spatial translations.
           </span>
         </li>
 
@@ -241,31 +231,38 @@
           <span class="phenomenon"> Energy conservation and time symmetry </span>
           <span class="dates">(18th–19th century)</span>:
           <span class="details">
-            Kinetic energy alone is not generally conserved, but when forces derive from a 
-            time-independent potential, the sum of kinetic and potential energy (mechanical energy) 
-            is conserved. This reflects invariance under time translations: 
-            physics does not depend on when an experiment is performed.
+            Kinetic energy alone is not conserved, but kinetic plus position-only potential energy
+            (mechanical energy) is. This reflects invariance under time translations.
           </span>
         </li>
 
         <li>
           <span class="phenomenon"> Angular momentum and rotational symmetry </span>
-          <span class="dates">(Euler, Lagrange)</span>:
+          <span class="dates">(Euler, D'Alembert)</span>:
           <span class="details">
-            Angular momentum measures rotational motion and evolves according to torque. 
-            It is conserved when the total torque vanishes, typically for central forces. 
-            This conservation reflects rotational invariance and explains phenomena such as 
-            Kepler’s second law for planetary motion.
+            Angular momentum evolves under torque and is conserved when the torque vanishes,
+            typically for central forces. It reflects rotational invariance and explains
+            Kepler's second law.
           </span>
         </li>
 
         <li>
           <span class="phenomenon"> Symmetries as the origin of conservation </span>
-          <span class="dates">(Noether’s insight)</span>:
+          <span class="dates">(Noether's insight)</span>:
           <span class="details">
-            Conservation laws are deeply tied to symmetries: translation symmetry yields momentum conservation, 
-            time symmetry yields energy conservation, and rotational symmetry yields angular momentum conservation. 
-            This perspective unifies classical mechanics and prepares the transition to Lagrangian and modern physics.
+            Translations, time translations and rotations yield conservation of momentum, energy
+            and angular momentum respectively. This prepares the transition to Lagrangian mechanics.
+          </span>
+        </li>
+
+        <li>
+          <span class="phenomenon"> Harmonic oscillators, damping and Fourier transforms </span>
+          <span class="dates">(Hooke, Fourier)</span>:
+          <span class="details">
+            The ideal oscillator conserves mechanical energy and traces ellipses in state space.
+            With linear damping, the poles of the transfer function give three regimes
+            (under-, over- and critically damped) and a state space that contracts toward the origin.
+            Near any stable equilibrium, systems behave like a harmonic oscillator.
           </span>
         </li>
 
@@ -274,10 +271,9 @@
   <br></br>
 <li> <a href="analytical_mechanics.pdf" style="font-size: 26px;" class="chapter-link"> Analytical mechanics I: constraints, Lagrangian mechanics and variational principles [Show PDF] </a>
 
-<p> A geometric reformulation of classical mechanics, adapted to constrained systems. The chapter introduces 
-  configuration spaces and generalized coordinates, eliminates constraint forces through D'Alembert's principle, 
-  and derives the Euler-Lagrange equations and Lagrangian formalism. It then develops generalized potentials, 
-  rheonomic constraints, the Hamiltonian, and the variational formulation through Hamilton's principle. </p>
+<p> A geometric reformulation of classical mechanics for constrained systems. Configuration spaces and generalized
+  coordinates, D'Alembert's principle, the Euler-Lagrange equations, generalized potentials and dissipation,
+  rheonomic constraints, and the variational formulation through Hamilton's principle. </p>
 
 <ul class="subtopics">
 
@@ -285,10 +281,8 @@
   <span class="phenomenon"> Constraints and configuration space </span>
   <span class="dates">(Lagrange, 18th century)</span>:
   <span class="details">
-    Holonomic constraints restrict the accessible configurations to a smooth
-    configuration manifold. This replaces the redundant ambient description
-    by the geometry of the system itself and identifies the number of degrees
-    of freedom.
+    Holonomic constraints restrict the accessible configurations to a smooth manifold,
+    which gives the true degrees of freedom and removes redundant coordinates.
   </span>
 </li>
 
@@ -296,9 +290,8 @@
   <span class="phenomenon"> Generalized coordinates and state space </span>
   <span class="dates">(Lagrange)</span>:
   <span class="details">
-    Local coordinates given by charts on the configuration manifold provide independent generalized
-    coordinates and velocities. The mechanical state is naturally represented by the tangent bundle. Despite
-     their name, configuration and state space are not always vector space.
+    Charts on the configuration manifold give independent generalized coordinates and velocities,
+    and the state lives in the tangent bundle. Despite their names, these spaces are not always vector spaces.
   </span>
 </li>
 
@@ -306,10 +299,8 @@
   <span class="phenomenon"> Virtual displacements and D'Alembert's principle </span>
   <span class="dates">(D'Alembert, 18th century)</span>:
   <span class="details">
-    Virtual displacements are tangent variations of the configuration at fixed time.
-    For holonomic constraints, constraint forces do no virtual work, allowing them
-    to disappear from Newton's equations and reducing the dynamics to the
-    configuration manifold.
+    Virtual displacements are tangent variations of the configuration at fixed time, built from
+    variations of paths. Constraint forces do no virtual work, so they vanish from the dynamics.
   </span>
 </li>
 
@@ -317,21 +308,18 @@
   <span class="phenomenon"> Euler-Lagrange equations and the Lagrangian </span>
   <span class="dates">(Euler, Lagrange, 18th century)</span>:
   <span class="details">
-    Expressing D'Alembert's principle in generalized coordinates leads to the
-    Euler-Lagrange equations. The dynamics is encoded
-    by the scalar Lagrangian (kinetic energy minus potential energy), reducing the original vector
-    equations to one scalar equation per degree of freedom.
+    D'Alembert's principle in generalized coordinates gives one scalar equation per degree of freedom,
+    encoded in the Lagrangian (kinetic minus potential energy).
   </span>
 </li>
 
 <li>
-  <span class="phenomenon"> Generalized potentials, forces and energy </span>
+  <span class="phenomenon"> Generalized potentials, energy and dissipation </span>
   <span class="dates">(Lagrangian mechanics)</span>:
   <span class="details">
-    Velocity dependent potential are naturally preserved by Euler-Lagrange dynamic, 
-    while non-conservative forces remain explicit. While the mechanical energy is then no longer conserved, 
-    a generalized version of it called "Hamiltonian" is conserved, as long as no explicit time dependence is 
-    considered.
+    Velocity-dependent potentials (at most linear in velocities) preserve the Euler-Lagrange structure.
+    Mechanical energy is then not conserved, but the Hamiltonian is when the Lagrangian has no explicit
+    time dependence. Linear dissipation is encoded by the Rayleigh function.
   </span>
 </li>
 
@@ -339,10 +327,8 @@
   <span class="phenomenon"> Scleronomic and rheonomic constraints </span>
   <span class="dates">(classical mechanics)</span>:
   <span class="details">
-    Time-independent constraints are scleronomic, while moving constraints are
-    rheonomic. Euler-Lagrange equations remain valid in both cases, but rheonomic
-    constraints modify the structure of the kinetic energy leading to a non-quadratic Lagrangian and generally preventing
-    the identification of the Hamiltonian with "kinetic energy + potential", by opposition to mechanical energy.
+    Moving constraints add linear and constant terms to the kinetic energy. Euler-Lagrange still holds,
+    but the Hamiltonian no longer equals kinetic plus potential energy.
   </span>
 </li>
 
@@ -350,10 +336,102 @@
   <span class="phenomenon"> Hamilton's principle and the action </span>
   <span class="dates">(Maupertuis, Euler, Hamilton)</span>:
   <span class="details">
-    The action is a functional on paths in configuration space. Requiring its
-    first variation to vanish, independently yields the
-    Euler-Lagrange equations and provides a formulation of mechanics that no
-    longer starts from forces or Newton's laws. This is a fully field dependent description.
+    The action is a functional on paths in configuration space. Requiring its first variation
+    to vanish gives the Euler-Lagrange equations without starting from forces.
+  </span>
+</li>
+
+</ul> 
+</li>
+  <br></br>
+<li> <a href="analytical_mechanics_2.pdf" style="font-size: 26px;" class="chapter-link"> Analytical mechanics II: Hamilton formalism, symmetries and normal modes [Show PDF] </a>
+
+<p> Dynamics moves from the tangent to the cotangent bundle. Hamilton's and Hamilton-Jacobi equations, symplectic
+  geometry and Liouville's theorem, Poisson brackets, Noether's theorem in both formulations, and normal modes
+  as a bridge to statistical physics. </p>
+
+<ul class="subtopics">
+
+<li>
+  <span class="phenomenon"> Legendre transform and phase space </span>
+  <span class="dates">(Legendre, Hamilton)</span>:
+  <span class="details">
+    Velocities are traded for conjugate momenta, which are covectors. The arena becomes the cotangent bundle
+    (phase space, dimension 2d), as long as the velocity Hessian of the Lagrangian is invertible.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Hamilton's equations </span>
+  <span class="dates">(Hamilton, 1830s)</span>:
+  <span class="details">
+    The second-order Euler-Lagrange equation becomes two first-order equations on phase space,
+    generated by the Hamiltonian.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Principal function and Hamilton-Jacobi equation </span>
+  <span class="dates">(Hamilton, Jacobi)</span>:
+  <span class="details">
+    Seen as a function of its endpoint event, the action gives a scalar function S(q,t) with p = ∂S/∂q and
+    energy = −∂S/∂t, which solves a single partial differential equation. It is single-valued only until
+    trajectories refocus, and it is the classical limit of the quantum phase.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Symplectic structure </span>
+  <span class="dates">(modern geometry)</span>:
+  <span class="details">
+    The symplectic form turns dH into the Hamiltonian vector field, whose integral curves
+    are the physical trajectories.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Liouville's theorem </span>
+  <span class="dates">(Liouville, 1838)</span>:
+  <span class="details">
+    The Hamiltonian flow preserves the symplectic form and phase-space volume; dissipation breaks this.
+    It is the mechanical basis of statistical mechanics.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Poisson brackets and generators </span>
+  <span class="dates">(Poisson, 1809)</span>:
+  <span class="details">
+    Observables evolve as df/dt = ∂f/∂t + {f, H}. Any observable generates a canonical transformation
+    (momentum: translations, angular momentum: rotations), and the bracket makes observables a Lie algebra,
+    the classical ancestor of quantum commutators.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Noether's theorem: Lagrangian form </span>
+  <span class="dates">(Noether, 1918)</span>:
+  <span class="details">
+    A continuous symmetry of the Lagrangian yields a conserved charge, linear in the momenta.
+    The converse fails: some conserved quantities have no such symmetry.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Noether's theorem: Hamiltonian form </span>
+  <span class="dates">(Noether → Poisson brackets)</span>:
+  <span class="details">
+    Here the statement is an equivalence: an observable is conserved if and only if its flow
+    is a symmetry of the Hamiltonian.
+  </span>
+</li>
+
+<li>
+  <span class="phenomenon"> Normal modes and zero modes </span>
+  <span class="dates">(Lagrange, Einstein, Debye)</span>:
+  <span class="details">
+    Near a stable equilibrium, the dynamics decouples into independent harmonic oscillators, and zero modes
+    reflect continuous symmetries. This is the bridge to equipartition, phonons and the thermodynamics of solids.
   </span>
 </li>
 
